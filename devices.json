@@ -1,5 +1,6 @@
 {
   "devices": {
-    "a1b2c3d4e5f60718": { "name": "Rahul", "start": "2026-12-28", "days": 30 }
+    "a1b2c3d4e5f60718": { "name": "Rahul", "start": "2026-12-28", "days": 30 },
+    "83237f6c5a24d394": { "name": "My phone", "start": "2026-12-28", "days": 30 }
   }
 }
